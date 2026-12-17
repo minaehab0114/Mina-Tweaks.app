@@ -1,31 +1,63 @@
-# Mina Tweaks
+<div align="center">
 
-أداة لتحسين إعدادات نظام Windows وتقليل العناصر والخدمات غير الضرورية، مع توضيح تأثير كل خيار قبل تطبيقه — **يلزم إعادة تشغيل الجهاز (Restart) بعد التنفيذ**.
+# ⚡ Mina Tweaks
 
-A clean Windows tweaking utility to disable unnecessary clutter with clear explanations before applying changes — **restart your PC after applying tweaks**.
+### Precision Windows Optimization Utility • أداة متقدمة لتحسين وتنظيف نظام Windows
 
----
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%20Windows%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#)
+[![Status](https://img.shields.io/badge/Status-Active%20Build-16A34A?style=for-the-badge)](#)
+[![Language](https://img.shields.io/badge/UI-Arabic%20RTL%20%7C%20English-7C3AED?style=for-the-badge)](#)
+[![Restart Required](https://img.shields.io/badge/Restart-Required%20After%20Apply-DC2626?style=for-the-badge)](#)
 
-## أبرز المميزات | Key Features
-- **شرح قبل التطبيق:** يوضح لك البرنامج وظيفة كل إعداد قبل تنفيذه لتكون على دراية كاملة.
-- **تنظيم وتصنيف حسب الأمان:** تقسيم الإعدادات (مثل الخصوصية، الإعلانات والإزعاج، الشكل والتاسكبار) مع بيان مستوى الأمان.
-- **بحث وتحكم سريع:** بحث فوري عن أي إعداد، اختيار الإعدادات الآمنة، أو التراجع عن التحديد.
-- **نقطة استعادة:** إمكانية إنشاء نقطة استعادة قبل التنفيذ لزيادة الأمان.
+<br>
 
----
+**تعطيل الإعدادات والخدمات والضوضاء غير الضرورية في ويندوز — مع شرح واضح لتأثير كل تعديل قبل تنفيذه.**
 
-## طريقة الاستخدام | How to Use
-1. حمّل المثبت (`MinaTweaksSetup.exe`) من المستودع أو من قسم **Releases**.
-2. شغّل البرنامج واختر الإعدادات المطلوبة بعد قراءة شرحها.
-3. فعّل خيار إنشاء نقطة استعادة (مستحسن)، ثم اضغط **نفّذ**.
-4. **أعد تشغيل الجهاز (Restart)** حتى تُطبّق التعديلات بشكل كامل.
+**Disable unnecessary Windows clutter, telemetry, and annoyances — with clear pre-tweak explanations before you apply anything.**
 
----
+<br>
 
-## تنبيه مهم | Important Note
-- التعديل على إعدادات النظام قد يؤثر على بعض السلوكيات أو الخيارات الافتراضية؛ اقرأ الشرح لكل خيار قبل تطبيقه، و**أعد تشغيل الجهاز بعد التنفيذ**.
-
----
-
-## معاينة الواجهة | Preview
 <img width="763" height="666" alt="Mina Tweaks Interface" src="https://github.com/user-attachments/assets/da1f6569-ef67-4d44-8efd-d278723463ec" />
+
+</div>
+
+---
+
+> ### 🔄 تنبيه إلزامي | Mandatory Restart Notice
+> بعد تطبيق التعديلات داخل **Mina Tweaks**، **يجب عمل Restart للجهاز** حتى تدخل التغييرات حيز التنفيذ الكامل والمستقر في النظام.
+>
+> After applying tweaks in **Mina Tweaks**, **you must restart your PC** so all changes take full and clean effect.
+
+---
+
+## 🎯 لماذا Mina Tweaks؟ | Why Mina Tweaks?
+
+| المحور \| Aspect | التفاصيل \| Details |
+| :--- | :--- |
+| **📖 شفافية كاملة \| Full Transparency** | يشرح لك البرنامج وظيفة كل خيار وتأثيره قبل تطبيقه — لا تعديل أعمى في إعدادات النظام. |
+| **🛡️ تصنيف الأمان \| Safety Guidance** | تقسيم واضح للخيارات بين الآمن وما يحتاج تفكيراً قبل التعديل (**آمن** / **فكّر الأول**). |
+| **🗂️ تنظيم هرمي \| Structured Sections** | فئات واضحة مثل **الخصوصية**، **الإعلانات والإزعاج**، و**الشكل والتاسكبار** لسهولة الوصول. |
+| **⚡ سرعة وتحكم \| Fast Control** | بحث فوري، اختيار الإعدادات الآمنة بضغطة، مسح التحديد، أو استرجاع المختار بسهولة. |
+| **🛟 نقطة استعادة \| Restore Point** | إمكانية إنشاء نقطة استعادة للنظام قبل التنفيذ كخطوة أمان إضافية. |
+
+---
+
+## 🚀 طريقة الاستخدام | Quick Start
+
+1. **حمّل المثبت** (`MinaTweaksSetup.exe`) من المستودع أو من قسم **Releases**.
+2. **شغّل الأداة** وحدّد الإعدادات التي تناسبك بعد قراءة شرح كل سطر.
+3. **فعّل نقطة الاستعادة** قبل التنفيذ (موصى به)، ثم اضغط **نفّذ**.
+4. **أعد تشغيل الجهاز (Restart)** لتثبيت التغييرات بالكامل.
+
+---
+
+## ⚠️ إخلاء مسؤولية وتنبيه | Disclaimer
+
+* التعديل على إعدادات نظام التشغيل يغيّر من سلوك بعض الخصائص أو الخدمات؛ راجع وصف كل إعداد بعناية قبل التنفيذ، واحتفظ بنقطة استعادة دائماً.
+* **لا تنسَ إعادة تشغيل الجهاز (Restart) بعد الضغط على نفّذ.**
+
+<div align="center">
+
+<sub>Built by <b>minaehab0114</b> • Mina Tweaks</sub>
+
+</div>
