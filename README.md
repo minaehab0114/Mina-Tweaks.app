@@ -1,3 +1,4 @@
+<img width="1914" height="1037" alt="Screenshot 2026-12-17 235013" src="https://github.com/user-attachments/assets/5bbbcd0c-e3af-479e-aada-d63d346dce66" />
 <div align="center">
 
 # ◈ NEXUS FULL
