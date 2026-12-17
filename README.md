@@ -10,7 +10,8 @@
 
 <br />
 
-<img src="Screenshot%202026-12-17%20235013.png" alt="Lord Mina Ehab Victor FUTURE HUD Screenshot" width="95%" />
+![Uploading Screenshot 2026-12-17 235013.png…]()
+
 
 </div>
 
