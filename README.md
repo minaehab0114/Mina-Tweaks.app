@@ -1,2 +1,31 @@
-# Mina-Tweaks
-Windows tweaking tool to disable unnecessary clutter with clear pre-tweak explanations. Restart your PC after applying changes.
+# Mina Tweaks
+
+أداة لتحسين إعدادات نظام Windows وتقليل العناصر والخدمات غير الضرورية، مع توضيح تأثير كل خيار قبل تطبيقه — **يلزم إعادة تشغيل الجهاز (Restart) بعد التنفيذ**.
+
+A clean Windows tweaking utility to disable unnecessary clutter with clear explanations before applying changes — **restart your PC after applying tweaks**.
+
+---
+
+## أبرز المميزات | Key Features
+- **شرح قبل التطبيق:** يوضح لك البرنامج وظيفة كل إعداد قبل تنفيذه لتكون على دراية كاملة.
+- **تنظيم وتصنيف حسب الأمان:** تقسيم الإعدادات (مثل الخصوصية، الإعلانات والإزعاج، الشكل والتاسكبار) مع بيان مستوى الأمان.
+- **بحث وتحكم سريع:** بحث فوري عن أي إعداد، اختيار الإعدادات الآمنة، أو التراجع عن التحديد.
+- **نقطة استعادة:** إمكانية إنشاء نقطة استعادة قبل التنفيذ لزيادة الأمان.
+
+---
+
+## طريقة الاستخدام | How to Use
+1. حمّل المثبت (`MinaTweaksSetup.exe`) من المستودع أو من قسم **Releases**.
+2. شغّل البرنامج واختر الإعدادات المطلوبة بعد قراءة شرحها.
+3. فعّل خيار إنشاء نقطة استعادة (مستحسن)، ثم اضغط **نفّذ**.
+4. **أعد تشغيل الجهاز (Restart)** حتى تُطبّق التعديلات بشكل كامل.
+
+---
+
+## تنبيه مهم | Important Note
+- التعديل على إعدادات النظام قد يؤثر على بعض السلوكيات أو الخيارات الافتراضية؛ اقرأ الشرح لكل خيار قبل تطبيقه، و**أعد تشغيل الجهاز بعد التنفيذ**.
+
+---
+
+## معاينة الواجهة | Preview
+<img width="763" height="666" alt="Mina Tweaks Interface" src="https://github.com/user-attachments/assets/da1f6569-ef67-4d44-8efd-d278723463ec" />
