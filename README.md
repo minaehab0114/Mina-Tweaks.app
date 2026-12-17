@@ -1,63 +1,25 @@
-<div align="center">
+# Lord Mina Ehab Victor (Mina Tweaks)
 
-# ⚡ Mina Tweaks
+أداة **Windows PowerShell 5.1** بواجهة **WPF** داكنة وعصرية (`FUTURE HUD`) باللغتين **العربية والإنجليزية** للتحكم في إعدادات الأداء، المعالج وكارت الشاشة، الشبكة، الخصوصية، إزالة البرامج غير المرغوبة، التنظيف، الإصلاحات السريعة، مع **نسخ احتياطي وتراجع (`Undo`)** ونقطة استعادة النظام.
 
-### Precision Windows Optimization Utility • أداة متقدمة لتحسين وتنظيف نظام Windows
+## أبرز المزايا
+* **واجهة سلسة وسريعة:** تحديث مباشر للكروت والفلاتر والبحث واللغة دون إعادة بناء ثقيلة للعناصر.
+* **دعم عربي / إنجليزي (`AR / EN`):** تبديل فوري بين اللغتين مع بحث سريع وتصفية حسب الفئة.
+* **المعالج وكارت الشاشة (`CPU & GPU`):** HAGS، Game Mode، Game DVR، خطة High Performance، تثبيت الأنوية (`Unpark CPU Cores`)، تعطيل Turbo Boost، وتعطيل `MPO`.
+* **الألعاب والشبكة (`Gaming & Network`):** إلغاء تسارع الماوس (`1:1`)، تقليل تأخير الحزم (`TcpNoDelay`)، خيارات `IPv6` و`Teredo`، ومسح كاش `DNS`.
+* **الخصوصية والإعلانات والشكل:** تقليل الـ Telemetry، تعطيل سجل النشاط والموقع، إيقاف إعلانات Start وشاشة القفل وStore، قائمة كليك يمين الكلاسيكية، وتأثيرات الأداء.
+* **الخدمات والتنظيف والإصلاحات:** تعطيل خدمات غير مستخدمة، Hibernation، Storage Sense، تنظيف الملفات المؤقتة، فحص `SFC`، إعادة ضبط الشبكة و`Windows Update`، وفتح لوحات ويندوز الكلاسيكية.
+* **نسخ احتياطي وتراجع (`Backup & Undo`):** حفظ القيم السابقة تلقائياً في `%ProgramData%\MinaTweaks` مع إمكانية التراجع عن التعديلات القابلة لذلك.
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%20Windows%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#)
-[![Status](https://img.shields.io/badge/Status-Active%20Build-16A34A?style=for-the-badge)](#)
-[![Language](https://img.shields.io/badge/UI-Arabic%20RTL%20%7C%20English-7C3AED?style=for-the-badge)](#)
-[![Restart Required](https://img.shields.io/badge/Restart-Required%20After%20Apply-DC2626?style=for-the-badge)](#)
+## التشغيل والبناء بـ NSIS
 
-<br>
+### 1. تشغيل السكريبت مباشرة
+1. افتح PowerShell كمسؤول (`Administrator`) أو شغّل `MinaTweaks.ps1` ليطلب الصلاحية تلقائياً.
+2. اختر التعديلات المطلوبة، راجع شرحها في الأسفل، ثم اضغط **نفّذ المحدد | Apply Selected** أو **رجّع المحدد | Undo Selected**.
 
-**تعطيل الإعدادات والخدمات والضوضاء غير الضرورية في ويندوز — مع شرح واضح لتأثير كل تعديل قبل تنفيذه.**
+### 2. تجميع ملف التثبيت (`Setup.exe`) عبر NSIS
+1. ضع `MinaTweaks.ps1` و`MinaTweaksSetup.nsi` في نفس المجلد.
+2. افتح **MakeNSISW** أو اسحب `MinaTweaksSetup.nsi` إلى نافذته لإنشاء `LordMinaEhabVictor_Setup.exe`.
 
-**Disable unnecessary Windows clutter, telemetry, and annoyances — with clear pre-tweak explanations before you apply anything.**
-
-<br>
-
-<img width="763" height="666" alt="Mina Tweaks Interface" src="https://github.com/user-attachments/assets/da1f6569-ef67-4d44-8efd-d278723463ec" />
-
-</div>
-
----
-
-> ### 🔄 تنبيه إلزامي | Mandatory Restart Notice
-> بعد تطبيق التعديلات داخل **Mina Tweaks**، **يجب عمل Restart للجهاز** حتى تدخل التغييرات حيز التنفيذ الكامل والمستقر في النظام.
->
-> After applying tweaks in **Mina Tweaks**, **you must restart your PC** so all changes take full and clean effect.
-
----
-
-## 🎯 لماذا Mina Tweaks؟ | Why Mina Tweaks?
-
-| المحور \| Aspect | التفاصيل \| Details |
-| :--- | :--- |
-| **📖 شفافية كاملة \| Full Transparency** | يشرح لك البرنامج وظيفة كل خيار وتأثيره قبل تطبيقه — لا تعديل أعمى في إعدادات النظام. |
-| **🛡️ تصنيف الأمان \| Safety Guidance** | تقسيم واضح للخيارات بين الآمن وما يحتاج تفكيراً قبل التعديل (**آمن** / **فكّر الأول**). |
-| **🗂️ تنظيم هرمي \| Structured Sections** | فئات واضحة مثل **الخصوصية**، **الإعلانات والإزعاج**، و**الشكل والتاسكبار** لسهولة الوصول. |
-| **⚡ سرعة وتحكم \| Fast Control** | بحث فوري، اختيار الإعدادات الآمنة بضغطة، مسح التحديد، أو استرجاع المختار بسهولة. |
-| **🛟 نقطة استعادة \| Restore Point** | إمكانية إنشاء نقطة استعادة للنظام قبل التنفيذ كخطوة أمان إضافية. |
-
----
-
-## 🚀 طريقة الاستخدام | Quick Start
-
-1. **حمّل المثبت** (`MinaTweaksSetup.exe`) من المستودع أو من قسم **Releases**.
-2. **شغّل الأداة** وحدّد الإعدادات التي تناسبك بعد قراءة شرح كل سطر.
-3. **فعّل نقطة الاستعادة** قبل التنفيذ (موصى به)، ثم اضغط **نفّذ**.
-4. **أعد تشغيل الجهاز (Restart)** لتثبيت التغييرات بالكامل.
-
----
-
-## ⚠️ إخلاء مسؤولية وتنبيه | Disclaimer
-
-* التعديل على إعدادات نظام التشغيل يغيّر من سلوك بعض الخصائص أو الخدمات؛ راجع وصف كل إعداد بعناية قبل التنفيذ، واحتفظ بنقطة استعادة دائماً.
-* **لا تنسَ إعادة تشغيل الجهاز (Restart) بعد الضغط على نفّذ.**
-
-<div align="center">
-
-<sub>Built by <b>minaehab0114</b> • Mina Tweaks</sub>
-
-</div>
+## تنبيه مهم
+بعض التعديلات أو أوامر التنظيف وحذف التطبيقات قد تؤثر على سلوك النظام أو لا يمكن التراجع عنها من داخل الأداة؛ يُنصح دائماً بتفعيل **نقطة الاستعادة (`Restore Point`)** وإعادة تشغيل الجهاز (`Restart`) بعد التطبيق.
